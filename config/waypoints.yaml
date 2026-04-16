@@ -1,14 +1,16 @@
 waypoints:
-  - x: 1.0
-    y: 0.0
-  - x: 1.0
-    y: 1.0
-  - x: 0.0
-    y: 1.0
-  - x: 0.0
-    y: 0.0
+  - x: 8.0
+    y: 5.5
+  - x: 8.0
+    y: 8.0
+  - x: 3.0
+    y: 8.0
+  - x: 3.0
+    y: 5.5
+  - x: 5.5
+    y: 5.5
 
 tolerance: 0.15
-angular_speed: 0.4
-linear_speed: 0.25
+angular_speed: 1.0
+linear_speed: 1.0
 angle_threshold: 0.05
